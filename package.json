@@ -20,6 +20,6 @@
   "devDependencies": {
     "gameweave": "0.7.0",
     "prettier": "3.9.10",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   }
 }
